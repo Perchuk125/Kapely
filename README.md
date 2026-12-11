@@ -1,3 +1,3 @@
-# Kapely - Ročníková práce
+# Kapely - Ročníková práce 
 Ročníková práce
-## Ruzne kapely
+## Ruzné kapely
